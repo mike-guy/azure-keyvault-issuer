@@ -3,7 +3,7 @@
 # workflow sets. To see what a release would do: MISE_ENV=release mise run release:next-version
 [tools]
 "aqua:caarlos0/svu" = "3.4.4"
-"aqua:sigstore/cosign" = "3.1.4"
+"aqua:sigstore/cosign" = "3.1.6"
 
 [vars]
 chart_dir = "charts/azure-keyvault-issuer"
