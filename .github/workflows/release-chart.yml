@@ -12,7 +12,7 @@ permissions: {}
 
 env:
   # renovate: datasource=github-releases depName=jdx/mise
-  MISE_VERSION: 2026.11.3
+  MISE_VERSION: 2026.12.3
   # The release tools are only in mise.release.toml.
   MISE_ENV: release
 
