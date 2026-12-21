@@ -47,12 +47,12 @@ yamllint = "1.38.0"
 [vars]
 e2e_cluster = "akv-issuer-e2e"
 # renovate: datasource=docker depName=quay.io/jetstack/charts/cert-manager
-cert_manager_version = "v1.21.3"
+cert_manager_version = "v1.22.0"
 e2e_namespace = "azure-keyvault-issuer"
 e2e_image = "azure-keyvault-issuer:e2e"
 e2e_aks_context = "akv-issuer-e2e-aks"
 # renovate: datasource=helm depName=workload-identity-webhook registryUrl=https://azure.github.io/azure-workload-identity/charts
-workload_identity_webhook_version = "1.6.1"
+workload_identity_webhook_version = "1.6.3"
 
 [env]
 # Used by scripts when e2e testing
